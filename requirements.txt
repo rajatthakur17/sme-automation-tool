@@ -1,0 +1,9 @@
+pandas
+numpy
+openpyxl
+streamlit
+pytest
+python-dotenv
+xlrd
+xlsxwriter
+watchdog

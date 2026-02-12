@@ -1,0 +1,4 @@
+ORDER ID, Date  , Total Amount , Customer Name
+101, 2023-01-01, 500.00, Alice
+102, 2023-01-02, 750.50, Bob
+103, 2023-01-03, 1200.00, Charlie
